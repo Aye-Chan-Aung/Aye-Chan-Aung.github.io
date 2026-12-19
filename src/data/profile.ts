@@ -38,20 +38,6 @@ export const profile = {
   // Never add the phone number here: the site is public.
 };
 
-// Hero stat strip: dot = the small coloured square before each label.
-export const heroStats = [
-  { value: "98.89%", label: "Model accuracy", dot: "blue" },
-  { value: "229K+", label: "Posts analysed", dot: "pink" },
-  { value: "3.63", label: "GPA at KMUTT", dot: "green" },
-  { value: "10", label: "Projects shipped", dot: "orange" },
-] as const;
-
-export const featuredResult = {
-  badge: "06/2026",
-  value: "98.89%",
-  caption: "Accuracy & F1 · MentalRoBERTa on 229K+ Reddit posts, with LIME & SHAP explanations",
-};
-
 export const focusAreas = [
   { title: "Data Science", detail: "Pandas, SQL, Power BI, statistics", icon: "data" },
   { title: "Machine Learning", detail: "PyTorch, Transformers, explainable AI", icon: "ai" },
@@ -67,7 +53,6 @@ export const about = {
     { label: "Based in", value: "Bangkok, Thailand" },
     { label: "Languages", value: "Burmese (native), English (upper intermediate)" },
   ],
-  photo: undefined as string | undefined, // e.g. "/photo.webp"
 };
 
 export const research = {
