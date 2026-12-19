@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aye Chan Aung — Portfolio (design reference)</title>
+<!-- Design reference for Claude Code: static HTML of the approved glassmorphism design. Rebuild it in React + Tailwind using DESIGN_SPEC.md. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#171514}
+html{scroll-behavior:smooth}
+a{color:#ffffff}a:hover{color:#e9e56b}
+.glass{backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%)}
+.btn{transition:background-color .15s ease,transform .15s ease,border-color .15s ease;cursor:pointer;text-decoration:none}
+.btn:hover{transform:translateY(-1px)}
+.white:hover{background:#ece9e4!important;color:#000000!important}
+.clear:hover{background:rgba(255,255,255,0.18)!important;color:#ffffff!important}
+.rail a{color:rgba(255,255,255,0.7)}.rail a:hover{background:rgba(255,255,255,0.12);color:#ffffff}
+.row{transition:background-color .2s ease}.row:hover{background:rgba(255,255,255,0.06)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #e9e56b;outline-offset:3px}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,0.5)}
+@media (max-width:767px){.hide-sm{display:none!important}.h1{font-size:2.75rem!important}.pad{padding:24px!important}.shell{padding:12px!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.row{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="shell" style="background: #171514; background-image: radial-gradient(900px 620px at 32% 6%, rgba(214,120,72,0.38), rgba(214,120,72,0) 62%), radial-gradient(700px 520px at 88% 18%, rgba(150,150,170,0.22), rgba(150,150,170,0) 60%), radial-gradient(900px 700px at 20% 55%, rgba(120,80,60,0.22), rgba(120,80,60,0) 60%), radial-gradient(800px 600px at 85% 85%, rgba(200,110,70,0.20), rgba(200,110,70,0) 60%), linear-gradient(180deg, #2b2625 0%, #1b1817 50%, #141211 100%); color: #ffffff; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; padding: 20px; display: flex; gap: 20px; align-items: flex-start; -webkit-font-smoothing: antialiased">
+
+<nav class="rail glass hide-sm" aria-label="Sections" style="position: sticky; top: 20px; flex: 0 0 72px; box-sizing: border-box; padding: 16px 0; border-radius: 28px; background: rgba(10,9,9,0.55); border: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; align-items: center; gap: 8px">
+<a href="#top" aria-label="Aye Chan Aung, back to top" style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #ffffff; color: #000000; font: 700 12px/1 Sora, Inter, sans-serif; letter-spacing: 0.02em; margin-bottom: 20px">ACA</a>
+<a href="#about" aria-label="About" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,0.14)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+<a href="#research" aria-label="Research" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31"></path><path d="M14 9.3V1.99"></path><path d="M8.5 2h7"></path><path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path><path d="M5.52 16h12.96"></path></svg></a>
+<a href="#projects" aria-label="Projects" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg></a>
+<a href="#skills" aria-label="Skills" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg></a>
+<a href="#education" aria-label="Education" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></a>
+<a href="#contact" aria-label="Contact" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
+<a href="Aye_Chan_Aung_CV.pdf" download="" aria-label="Download CV" style="width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; margin-top: 40px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg></a>
+</nav>
+
+<div style="flex: 1 1 auto; min-width: 0; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
+<header style="display: flex; align-items: center; gap: 12px; padding: 8px 8px 4px">
+<p class="hide-sm" style="margin: 0; font: 600 26px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.01em">Aye Chan Aung</p>
+<span style="margin-left: auto; display: flex; gap: 6px; align-items: center">
+<a class="btn clear" href="mailto:ayechanaung415@gmail.com" aria-label="Email" style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
+<a class="btn clear" href="https://github.com/Aye-Chan-Aung" aria-label="GitHub" style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a>
+<a class="btn clear" href="https://linkedin.com/in/aye-chan-aung-466b2630a/" aria-label="LinkedIn" style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+<a class="btn white" href="Aye_Chan_Aung_CV.pdf" download="" style="margin-left: 6px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 14px; background: #ffffff; color: #000000; font-weight: 600; font-size: 14px; box-sizing: border-box">Resume</a>
+</span>
+</header>
+
+
+<section id="top" style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="glass" style="flex: 2 1 600px; min-width: 0; border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 24px 60px rgba(0,0,0,0.25); overflow: hidden; position: relative">
+<div aria-hidden="true" style="position: absolute; right: -80px; top: -40px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(232,128,70,0.45) 0%, rgba(232,128,70,0) 65%); pointer-events: none"></div>
+<div class="pad" style="position: relative; padding: 40px 40px 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0">
+<p style="margin: 0 0 18px; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.14); font-size: 13px; font-weight: 500"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 10px #4ade80"></span>Open to internships · Bangkok</p>
+<h1 class="h1" style="margin: 0 0 16px; font: 600 4rem/1.02 Sora, Inter, sans-serif; letter-spacing: -0.03em">Aye Chan Aung</h1>
+<p style="margin: 0 0 8px; font-size: 20px; line-height: 1.45">I build explainable AI models and the web apps that put them in people's hands.</p>
+<p style="margin: 0 0 28px; font-size: 15px; color: rgba(255,255,255,0.68)">Computer Science Student @ KMUTT · Data Science, ML &amp; Full-Stack Developer</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="btn white" href="#projects" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 14px; background: #ffffff; color: #000000; font-weight: 600; font-size: 15px; box-sizing: border-box">View Projects</a>
+<a class="btn clear" href="Aye_Chan_Aung_CV.pdf" download="" style="display: inline-flex; align-items: center; gap: 8px; min-height: 50px; padding: 0 24px; border-radius: 14px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18); color: #ffffff; font-weight: 500; font-size: 15px; box-sizing: border-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>Download CV</a>
+</div>
+</div>
+<div style="flex: 0 1 280px; min-width: 220px; aspect-ratio: 4 / 5; align-self: flex-end; border-radius: 28px 28px 0 0; background: linear-gradient(180deg, rgba(232,128,70,0.30) 0%, rgba(255,255,255,0.06) 100%); border: 1px solid rgba(255,255,255,0.14); border-bottom: 0; display: grid; place-items: center; color: rgba(255,255,255,0.75); font-size: 13px">Your portrait</div>
+</div>
+<div class="glass" style="position: relative; margin: 0 20px 20px; padding: 18px 22px; border-radius: 24px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px">
+<div style="flex: 1 1 110px"><div style="font: 600 32px/1.1 Sora, Inter, sans-serif; letter-spacing: -0.02em">98.89%</div><div style="margin-top: 6px; display: flex; align-items: center; gap: 6px; font-size: 12px; color: rgba(255,255,255,0.72)"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 4px; background: #5b8def"></span>Model accuracy</div></div>
+<div style="flex: 1 1 110px"><div style="font: 600 32px/1.1 Sora, Inter, sans-serif; letter-spacing: -0.02em">229K+</div><div style="margin-top: 6px; display: flex; align-items: center; gap: 6px; font-size: 12px; color: rgba(255,255,255,0.72)"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 4px; background: #f06ba8"></span>Posts analysed</div></div>
+<div style="flex: 1 1 110px"><div style="font: 600 32px/1.1 Sora, Inter, sans-serif; letter-spacing: -0.02em">3.63</div><div style="margin-top: 6px; display: flex; align-items: center; gap: 6px; font-size: 12px; color: rgba(255,255,255,0.72)"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 4px; background: #4ade80"></span>GPA at KMUTT</div></div>
+<div style="flex: 1 1 110px"><div style="font: 600 32px/1.1 Sora, Inter, sans-serif; letter-spacing: -0.02em">8</div><div style="margin-top: 6px; display: flex; align-items: center; gap: 6px; font-size: 12px; color: rgba(255,255,255,0.72)"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 4px; background: #fb923c"></span>Projects shipped</div></div>
+<a class="btn white" href="#projects" aria-label="Go to projects" style="flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #ffffff; color: #000000"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+</div>
+</div>
+
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div class="glass" style="flex: 1 1 auto; border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><p style="margin: 0; font-size: 15px; font-weight: 500">Featured research</p><span style="padding: 4px 10px; border-radius: 999px; background: #0b0a0a; font-size: 12px; font-weight: 600">06/2026</span></div>
+<svg width="100%" height="56" viewBox="0 0 300 56" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M0 40 C 30 10, 55 10, 80 30 S 130 52, 160 30 S 210 4, 240 22 S 285 44, 300 18" stroke="#e9e56b" stroke-width="2.5" stroke-linecap="round"></path><path d="M0 46 C 40 30, 70 50, 110 38 S 180 14, 220 34 S 270 50, 300 36" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+<div style="font: 600 52px/1 Sora, Inter, sans-serif; letter-spacing: -0.03em; color: #c9f07c">98.89%</div>
+<p style="margin: 0; font-size: 14px; color: rgba(255,255,255,0.72)">Accuracy &amp; F1 · MentalRoBERTa on 229K+ Reddit posts, with LIME &amp; SHAP explanations</p>
+<a href="#research" style="margin-top: auto; padding-top: 6px; font-size: 14px; font-weight: 600; color: #e9e56b; text-decoration: none">See the research ↗</a>
+</div>
+<div class="glass" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 4px; font-size: 15px; font-weight: 500">Focus areas</p>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 18px; background: rgba(255,255,255,0.06)"><span style="flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(91,141,239,0.25); color: #a9c4ff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg></span><div><div style="font-size: 14px; font-weight: 600">Data Science</div><div style="font-size: 12px; color: rgba(255,255,255,0.68)">Pandas, SQL, Power BI, statistics</div></div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 18px; background: rgba(255,255,255,0.06)"><span style="flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(240,107,168,0.25); color: #ffb3d4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg></span><div><div style="font-size: 14px; font-weight: 600">Machine Learning</div><div style="font-size: 12px; color: rgba(255,255,255,0.68)">PyTorch, Transformers, explainable AI</div></div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 18px; background: rgba(255,255,255,0.06)"><span style="flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(251,146,60,0.25); color: #ffc79a"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></span><div><div style="font-size: 14px; font-weight: 600">Full-Stack Web</div><div style="font-size: 12px; color: rgba(255,255,255,0.68)">React, Node.js, LLM-powered apps</div></div></div>
+</div>
+</div>
+</section>
+
+<section id="about" class="glass pad" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 36px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 3 1 420px; min-width: 0">
+<h2 style="margin: 0 0 16px; font: 600 26px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.01em">About me</h2>
+<p style="margin: 0 0 14px; font-size: 19px; line-height: 1.55">I'm a Computer Science student at KMUTT with a strong interest in data science, machine learning and web development, including NLP research on explainable AI.</p>
+<p style="margin: 0; font-size: 16px; color: rgba(255,255,255,0.72)">I build academic, research and personal projects with modern tools, and I'm looking for an internship where I can get real-world experience and keep sharpening my technical skills.</p>
+</div>
+<dl style="flex: 2 1 340px; min-width: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start">
+<div style="padding: 16px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><dt style="font-size: 12px; color: rgba(255,255,255,0.68)">University</dt><dd style="margin: 4px 0 0; font-weight: 600; font-size: 15px">KMUTT Computer Science, 2023 – present</dd></div>
+<div style="padding: 16px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><dt style="font-size: 12px; color: rgba(255,255,255,0.68)">GPA</dt><dd style="margin: 4px 0 0; font: 600 22px/1.2 Sora, Inter, sans-serif; color: #c9f07c">3.63 / 4.00</dd></div>
+<div style="padding: 16px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><dt style="font-size: 12px; color: rgba(255,255,255,0.68)">Based in</dt><dd style="margin: 4px 0 0; font-weight: 600; font-size: 15px">Bangkok, Thailand</dd></div>
+<div style="padding: 16px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><dt style="font-size: 12px; color: rgba(255,255,255,0.68)">Languages</dt><dd style="margin: 4px 0 0; font-weight: 600; font-size: 15px">Burmese (native), English (upper intermediate)</dd></div>
+</dl>
+</section>
+
+<section id="research" class="glass pad" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 36px">
+<p style="margin: 0 0 10px; font-size: 13px; color: rgba(255,255,255,0.68)">Featured research · Research Intern, Yuan Ze University (Taiwan) × KMUTT · 06/2026</p>
+<h2 style="margin: 0 0 12px; font: 600 32px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.02em; max-width: 820px">Detecting Suicidal Ideation with MentalRoBERTa, LIME &amp; SHAP</h2>
+<p style="margin: 0 0 28px; font-size: 17px; color: rgba(255,255,255,0.72); max-width: 720px">A fine-tuned, domain-specific transformer that flags suicidal posts on Reddit, with explanations people can actually read.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 28px">
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><div style="font: 600 34px/1 Sora, Inter, sans-serif; letter-spacing: -0.02em; color: #c9f07c">98.89%</div><div style="margin-top: 10px; font-size: 13px; color: rgba(255,255,255,0.72)">Accuracy &amp; F1-score</div></div>
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><div style="font: 600 34px/1 Sora, Inter, sans-serif; letter-spacing: -0.02em">229K+</div><div style="margin-top: 10px; font-size: 13px; color: rgba(255,255,255,0.72)">Reddit posts in the dataset</div></div>
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><div style="font: 600 34px/1 Sora, Inter, sans-serif; letter-spacing: -0.02em">45,900</div><div style="margin-top: 10px; font-size: 13px; color: rgba(255,255,255,0.72)">Posts in the test set</div></div>
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08)"><div style="font: 600 34px/1 Sora, Inter, sans-serif; letter-spacing: -0.02em">4</div><div style="margin-top: 10px; font-size: 13px; color: rgba(255,255,255,0.72)">Transformer models benchmarked</div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 3 1 360px; min-width: 0">
+<ul style="margin: 0 0 24px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="flex: none; margin-top: 9px; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span><span>Fine-tuned MentalRoBERTa on 229,000+ Reddit posts, reaching 98.89% accuracy and F1 on a 45,900-post test set.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="flex: none; margin-top: 9px; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span><span>Benchmarked against DistilBERT, BERT and RoBERTa under identical splits and hyper-parameters.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="flex: none; margin-top: 9px; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span><span>Designed a negation-preserving stop-word filter so LIME and SHAP surface real emotional cues ("worthless", "lost") instead of filler words.</span></li>
+</ul>
+<ul aria-label="Technologies" style="list-style: none; margin: 0 0 24px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">PyTorch</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Hugging Face</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">NLP</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Explainable AI</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">LIME · SHAP</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="btn white" href="https://github.com/Aye-Chan-Aung/Detecting-Suicidal-Ideation-with-MentalRoBERTa-LIME-SHAP" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 14px; background: #ffffff; color: #000000; font-weight: 600; font-size: 15px; box-sizing: border-box">View repository</a>
+<a class="btn clear" href="#research" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 14px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18); color: #ffffff; font-weight: 500; font-size: 15px; box-sizing: border-box">Read the paper</a>
+</div>
+</div>
+<div style="flex: 2 1 280px; min-width: 0; aspect-ratio: 4 / 3; border-radius: 24px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); display: grid; place-items: center; color: rgba(255,255,255,0.72); font-size: 13px">LIME / SHAP explanation plot</div>
+</div>
+</section>
+
+<section id="projects" class="glass" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 32px 20px 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; padding: 0 16px 20px">
+<h2 style="margin: 0; font: 600 26px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.01em">Selected projects</h2>
+<div role="group" aria-label="Filter projects by category" style="margin-left: auto; display: flex; flex-wrap: wrap; gap: 6px; padding: 5px; border-radius: 18px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10)">
+
+<button type="button" class="btn" data-filter="all" aria-pressed="true" style="min-height: 40px; padding: 0 16px; border-radius: 13px; border: 0; font: 500 14px/1 Inter, system-ui, sans-serif; background: #ffffff; color: #000000">All</button>
+
+<button type="button" class="btn" data-filter="ai-ml" aria-pressed="false" style="min-height: 40px; padding: 0 16px; border-radius: 13px; border: 0; font: 500 14px/1 Inter, system-ui, sans-serif; background: transparent; color: rgba(255,255,255,0.78)">AI / ML</button>
+
+<button type="button" class="btn" data-filter="data" aria-pressed="false" style="min-height: 40px; padding: 0 16px; border-radius: 13px; border: 0; font: 500 14px/1 Inter, system-ui, sans-serif; background: transparent; color: rgba(255,255,255,0.78)">Data Analysis</button>
+
+<button type="button" class="btn" data-filter="web" aria-pressed="false" style="min-height: 40px; padding: 0 16px; border-radius: 13px; border: 0; font: 500 14px/1 Inter, system-ui, sans-serif; background: transparent; color: rgba(255,255,255,0.78)">Web &amp; Mobile</button>
+
+</div>
+</div>
+<div class="hide-sm" style="display: flex; gap: 16px; padding: 0 16px 12px; border-bottom: 1px solid rgba(255,255,255,0.12); font-size: 13px; color: rgba(255,255,255,0.68)">
+<span style="flex: 3 1 300px">Project</span><span style="flex: 2 1 220px">Key result</span><span style="flex: 0 0 110px">Date</span><span style="flex: 0 0 140px">Links</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 12px">
+
+<article class="row" data-cats="ai-ml web" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(91,141,239,0.25); color: #a9c4ff">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+
+
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Asset AI — AI-Powered Financial Intelligence Terminal</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Full-Stack &amp; AI Agent Developer · AI agent · Full-stack</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">React · Node.js · LLM integration · AI agents</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>2 answer modes</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">Claude-powered analyst: plain English or EMA/RSI view, from live price, market cap and P/E</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>2026 – now</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+<a class="btn clear" href="https://github.com/Aye-Chan-Aung/Capstone-Project-UI-Prototype" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-weight: 600">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+
+</div>
+</article>
+
+<article class="row" data-cats="ai-ml" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(91,141,239,0.25); color: #a9c4ff">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+
+
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Sleep Apnea Detection from Breathing Sounds</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">CSC532 Machine Learning · Deep learning · Audio</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">PyTorch · CNN · Audio · Deep learning</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>0.818 ROC-AUC</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">76.3% accuracy, SE-ResNet on mel-spectrograms, patient-level evaluation</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>2026</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+<a class="btn clear" href="https://github.com/Aye-Chan-Aung/Sleep-Apnea-Detection-From-Breathing-Sounds-Using-Deep-Learning" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-weight: 600">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+
+</div>
+</article>
+
+<article class="row" data-cats="ai-ml data" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(91,141,239,0.25); color: #a9c4ff">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"></rect><rect width="6" height="6" x="9" y="9" rx="1"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+
+
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Advanced House Price Prediction</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Data Scientist · Machine learning · Kaggle</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">Scikit-Learn · XGBoost · LightGBM</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>70 / 15 / 15 blend</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">Custom stacked Ridge, Lasso, ElasticNet &amp; GBoost, blended with XGBoost and LightGBM</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>10/2025</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+<a class="btn clear" href="https://github.com/Aye-Chan-Aung/Data-Science-Project-House-Price-Estimation-" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-weight: 600">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+
+</div>
+</article>
+
+<article class="row" data-cats="data" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(240,107,168,0.25); color: #ffb3d4">
+
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Customer Shopping Behavior Analysis</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Data Analyst · Data analysis</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">Python · SQL · Power BI · Pandas</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>3,900+ transactions</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">10+ SQL queries on discounts, loyalty and subscriptions, in a Power BI dashboard</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>12/2025</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+<a class="btn clear" href="https://github.com/Aye-Chan-Aung/Customer-Behavior-Analysis" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-weight: 600">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+
+</div>
+</article>
+
+<article class="row" data-cats="data" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(240,107,168,0.25); color: #ffb3d4">
+
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Sleep &amp; Health Data Analysis</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Data Analyst · Statistics</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">Python · Pandas · SciPy · Seaborn</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>100+ participants</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">Sleep, activity, gender and disorders tested for significance with SciPy</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>12/2025</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+<a class="btn clear" href="https://github.com/Aye-Chan-Aung/Sleep-And-Health-Analysis" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; font-weight: 600">GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+
+</div>
+</article>
+
+<article class="row" data-cats="web" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(251,146,60,0.25); color: #ffc79a">
+
+
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Trasholini — Waste Disposal Assistant</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Frontend Developer &amp; PM · Mobile · AI integration</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">Mobile · AI integration · Project management</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>Real-time camera AI</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">Waste classification UI with disposal guidance; led WBS and Wideband Delphi</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>05/2025</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+
+<span style="display: inline-flex; align-items: center; gap: 6px; color: rgba(255,255,255,0.68)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Private team repo</span>
+</div>
+</article>
+
+<article class="row" data-cats="web" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(251,146,60,0.25); color: #ffc79a">
+
+
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Echo — Audio Journaling App</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Frontend Developer &amp; PM · Mobile · Flutter</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">Flutter · Dart · Project management</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>iOS + Android</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">Flutter recording and playback UI, delivered on time as PM</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>04/2025</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+
+<span style="display: inline-flex; align-items: center; gap: 6px; color: rgba(255,255,255,0.68)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Private team repo</span>
+</div>
+</article>
+
+<article class="row" data-cats="web" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 14px 16px; border-radius: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08)">
+<div style="flex: 3 1 300px; min-width: 0; display: flex; gap: 14px; align-items: center">
+<span style="flex: none; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: rgba(251,146,60,0.25); color: #ffc79a">
+
+
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+</span>
+<div style="min-width: 0">
+<h3 style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600">Property Seeker — Real Estate Platform</h3>
+<p style="margin: 2px 0 0; font-size: 13px; color: rgba(255,255,255,0.68)">Full-Stack Developer · Full-stack web</p>
+<p style="margin: 4px 0 0; font-size: 12px; color: rgba(255,255,255,0.6)">JavaScript · CSS · Node.js</p>
+</div>
+</div>
+<div style="flex: 2 1 220px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>Front end + back end</div>
+<div style="margin: 2px 0 0 16px; font-size: 12px; line-height: 1.45; color: rgba(255,255,255,0.68)">Property cards, dynamic search filters and the backend services</div>
+</div>
+<div style="flex: 0 0 110px; display: flex; align-items: center; gap: 8px; font-size: 14px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>06/2024</div>
+<div style="flex: 0 0 140px; font-size: 13px">
+
+<span style="display: inline-flex; align-items: center; gap: 6px; color: rgba(255,255,255,0.68)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Private team repo</span>
+</div>
+</article>
+
+</div>
+</section>
+
+
+
+<section id="skills" class="glass pad" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 36px">
+<h2 style="margin: 0 0 24px; font: 600 26px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.01em">Skills</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px">
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">AI / ML</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">PyTorch</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Hugging Face Transformers</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Scikit-Learn</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">XGBoost</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">LightGBM</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">NLP</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Explainable AI (LIME, SHAP)</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">LLM Integration</li>
+</ul>
+</div>
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">Data</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Python</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Pandas</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">NumPy</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">SciPy</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">SQL</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Power BI</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Matplotlib</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Seaborn</li>
+</ul>
+</div>
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">Web &amp; Mobile</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">React</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Node.js</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">HTML</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">CSS</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">JavaScript</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Flutter</li>
+</ul>
+</div>
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">Programming languages</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Python</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Java</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">JavaScript</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">SQL</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Dart</li>
+</ul>
+</div>
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">Tools</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Git</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">GitHub</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Jupyter</li>
+</ul>
+</div>
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">Soft skills</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Leadership</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Project management (WBS, Wideband Delphi)</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Communication</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Teamwork</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Problem-solving</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Adaptability</li>
+</ul>
+</div>
+
+<div style="padding: 20px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<h3 style="margin: 0 0 12px; font-size: 14px; font-weight: 600; color: #e9e56b">Spoken</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">Burmese (native)</li><li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; line-height: 1.3">English (upper intermediate)</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="education" class="glass pad" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 36px">
+<h2 style="margin: 0 0 24px; font: 600 26px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.01em">Education</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 22px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<p style="flex: 0 0 170px; margin: 0; display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: rgba(255,255,255,0.72)"><span aria-hidden="true" style="flex: none; margin-top: 8px; width: 8px; height: 8px; border-radius: 50%; background: #4ade80"></span>08/2023 – Present</p>
+<div style="flex: 1 1 360px; min-width: 0">
+<h3 style="margin: 0 0 4px; font: 600 19px/1.35 Sora, Inter, sans-serif">B.Sc. Computer Science</h3>
+<p style="margin: 0 0 12px; color: rgba(255,255,255,0.78)">King Mongkut's University of Technology Thonburi (KMUTT), Bangkok · GPA <strong style="color: #c9f07c">3.63 / 4.00</strong></p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px">
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Full Stack Web Development</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Artificial Intelligence</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Data Science</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Database Systems</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Algorithms &amp; Data Structures</li>
+<li style="padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12)">Machine Learning &amp; Agents</li>
+</ul>
+</div>
+</li>
+<li style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 22px; border-radius: 22px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08)">
+<p style="flex: 0 0 170px; margin: 0; display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: rgba(255,255,255,0.72)"><span aria-hidden="true" style="flex: none; margin-top: 8px; width: 8px; height: 8px; border-radius: 50%; background: #e9e56b"></span>06/2026</p>
+<div style="flex: 1 1 360px; min-width: 0">
+<h3 style="margin: 0 0 4px; font: 600 19px/1.35 Sora, Inter, sans-serif">Research Internship</h3>
+<p style="margin: 0; color: rgba(255,255,255,0.78)">Yuan Ze University, Taoyuan, Taiwan · NLP and explainable-AI research, in collaboration with KMUTT</p>
+</div>
+</li>
+</ol>
+</section>
+
+<section id="contact" class="glass pad" style="border-radius: 32px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10); padding: 36px; display: flex; flex-wrap: wrap; gap: 32px; position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; left: -120px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; background: radial-gradient(circle, rgba(232,128,70,0.35) 0%, rgba(232,128,70,0) 65%); pointer-events: none"></div>
+<div style="position: relative; flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 14px; font: 600 2.75rem/1.08 Sora, Inter, sans-serif; letter-spacing: -0.03em">Let's work together</h2>
+<p style="margin: 0 0 28px; font-size: 17px; color: rgba(255,255,255,0.72); max-width: 440px">I'm looking for an internship in Data Science, Machine Learning or Full-Stack Web Development. Email is the fastest way to reach me.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<li><a class="btn clear" href="mailto:ayechanaung415@gmail.com" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; border-radius: 18px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>ayechanaung415@gmail.com</a></li>
+<li><a class="btn clear" href="https://github.com/Aye-Chan-Aung" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; border-radius: 18px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>github.com/Aye-Chan-Aung</a></li>
+<li><a class="btn clear" href="https://linkedin.com/in/aye-chan-aung-466b2630a/" style="display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 16px; border-radius: 18px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); color: #ffffff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>LinkedIn · Aye Chan Aung</a></li>
+</ul>
+</div>
+<form action="mailto:ayechanaung415@gmail.com" method="post" enctype="text/plain" style="position: relative; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 26px; border-radius: 26px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10)">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-name" style="font-size: 13px; font-weight: 500">Name</label><input id="c-name" name="name" type="text" autocomplete="name" placeholder="Your name" style="min-height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.14); color: #ffffff; font: 16px Inter, system-ui, sans-serif; box-sizing: border-box"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-email" style="font-size: 13px; font-weight: 500">Email</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" style="min-height: 48px; padding: 0 16px; border-radius: 14px; background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.14); color: #ffffff; font: 16px Inter, system-ui, sans-serif; box-sizing: border-box"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="c-msg" style="font-size: 13px; font-weight: 500">Message</label><textarea id="c-msg" name="message" rows="5" placeholder="Tell me about the role or project" style="padding: 14px 16px; border-radius: 14px; background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.14); color: #ffffff; font: 16px/1.5 Inter, system-ui, sans-serif; resize: vertical; box-sizing: border-box"></textarea></div>
+<button type="submit" class="btn white" style="align-self: flex-start; min-height: 50px; padding: 0 28px; border-radius: 14px; background: #ffffff; color: #000000; border: 0; font: 600 15px Inter, system-ui, sans-serif">Send message</button>
+</form>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding: 8px 12px 12px; font-size: 13px; color: rgba(255,255,255,0.68)">
+<span>© 2026 Aye Chan Aung · Built with React &amp; Tailwind</span>
+<a href="#top" style="color: rgba(255,255,255,0.8)">Back to top ↑</a>
+</footer>
+
+</div>
+</div>
+<script>
+// Project filter. In React keep `filter` in state and filter profile.ts projects by `categories`.
+document.querySelectorAll('[data-filter]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var id = btn.dataset.filter;
+    document.querySelectorAll('[data-filter]').forEach(function (b) {
+      var on = b === btn;
+      b.setAttribute('aria-pressed', on);
+      b.style.background = on ? '#ffffff' : 'transparent';
+      b.style.color = on ? '#000000' : 'rgba(255,255,255,0.78)';
+    });
+    document.querySelectorAll('article[data-cats]').forEach(function (row) {
+      var show = id === 'all' || row.dataset.cats.split(' ').indexOf(id) !== -1;
+      row.style.display = show ? 'flex' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
