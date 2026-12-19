@@ -24,8 +24,8 @@
     --pink: #f06ba8;
     --orange: #fb923c;
 
-    --font-display: Sora, Inter, sans-serif;
-    --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-display: 'Sora Variable', Sora, 'Inter Variable', Inter, sans-serif;
+    --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
 
     --radius-card: 32px;
     --radius-tile: 22px;

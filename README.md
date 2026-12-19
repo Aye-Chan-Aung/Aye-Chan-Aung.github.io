@@ -9,6 +9,25 @@
 
 ---
 
+## 0. Working on the site
+
+```bash
+npm install        # once
+npm run dev        # http://localhost:5173
+npm run build      # production build in dist/
+npm run preview    # serve dist/ at http://localhost:4173
+npm run lint       # oxlint
+```
+
+- **Change any text, project, skill or link:** edit `src/data/profile.ts` only.
+- **Add images:** put a WebP in `public/` and set `about.photo` (hero portrait) or `research.plotImage` (LIME/SHAP plot) in `profile.ts`. Project screenshots go in `public/projects/`.
+- **Paper link:** set `research.paperUrl` in `profile.ts`.
+- **CV:** replace `public/Aye_Chan_Aung_CV.pdf` (keep the file name).
+- **Design:** `design-handoff/` holds the approved spec (`DESIGN_SPEC.md` replaces §8 below) and the reference page.
+- **Deploy:** push to `main` on the `Aye-Chan-Aung.github.io` repo; `.github/workflows/deploy.yml` builds and publishes to GitHub Pages (set Settings → Pages → Source to "GitHub Actions" once).
+
+---
+
 ## 1. Positioning
 
 | | |

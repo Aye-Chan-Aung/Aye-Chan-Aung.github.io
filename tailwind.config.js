@@ -32,8 +32,8 @@ export default {
         },
       },
       fontFamily: {
-        display: ['Sora', 'Inter', 'sans-serif'],
-        sans: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
+        display: ['"Sora Variable"', 'Sora', '"Inter Variable"', 'Inter', 'sans-serif'],
+        sans: ['"Inter Variable"', 'Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
       },
       fontSize: {
         hero: ['4rem', { lineHeight: '1.02', letterSpacing: '-0.03em', fontWeight: '600' }],
