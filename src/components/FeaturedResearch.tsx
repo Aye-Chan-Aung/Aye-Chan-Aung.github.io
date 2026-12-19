@@ -46,12 +46,17 @@ export function FeaturedResearch() {
             <ChipList items={research.tags} label="Technologies" />
           </div>
           <div className="flex flex-wrap gap-2.5">
-            <ButtonLink href={research.repo} size="sm">
+            <ButtonLink href={research.caseStudy} size="sm">
+              Read the case study
+            </ButtonLink>
+            <ButtonLink href={research.repo} variant="glass" size="sm">
               View repository
             </ButtonLink>
-            <ButtonLink href={research.paperUrl ?? '#research'} variant="glass" size="sm">
-              Read the paper
-            </ButtonLink>
+            {research.paperUrl && (
+              <ButtonLink href={research.paperUrl} variant="glass" size="sm">
+                Read the paper
+              </ButtonLink>
+            )}
           </div>
         </div>
         <PictureSlot

@@ -19,7 +19,8 @@ npm run preview    # serve dist/ at http://localhost:4173
 npm run lint       # oxlint
 ```
 
-- **Change any text, project, skill or link:** edit `src/data/profile.ts` only.
+- **Change any text, project, skill or link:** edit `src/data/profile.ts`.
+- **Project detail pages** (`/projects/<slug>/`): edit `src/data/caseStudies.ts`. Each entry has facts, metrics and sections built from blocks (paragraph, list, steps, table, figure, callout, code). The build writes one HTML file per entry with its own title and description. Charts go in `public/projects/`.
 - **Add images:** put a WebP in `public/` and set `about.photo` (hero portrait) or `research.plotImage` (LIME/SHAP plot) in `profile.ts`. Project screenshots go in `public/projects/`.
 - **Paper link:** set `research.paperUrl` in `profile.ts`.
 - **CV:** replace `public/Aye_Chan_Aung_CV.pdf` (keep the file name).

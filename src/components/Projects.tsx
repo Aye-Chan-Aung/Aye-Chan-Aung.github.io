@@ -1,10 +1,12 @@
 import { m } from 'framer-motion'
-import { ArrowUpRight, Lock } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Lock } from 'lucide-react'
 import { useState } from 'react'
+import { caseStudyHref, findCaseStudy } from '../data/caseStudies'
 import { projectFilters, projects, type Project, type ProjectCategory } from '../data/profile'
 import { useReveal } from '../hooks/useReveal'
 import { cn } from '../lib/cn'
 import { categoryStyles } from '../lib/categories'
+import { GitHubIcon } from './icons'
 import { Dot } from './ui/Dot'
 
 type FilterId = 'all' | ProjectCategory
@@ -12,8 +14,12 @@ type FilterId = 'all' | ProjectCategory
 const linkButton =
   'inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-white/[0.16] bg-glass-strong px-3.5 font-semibold text-white transition-[background-color,transform] duration-150 hover:-translate-y-px hover:bg-white/[0.18] hover:text-white motion-reduce:hover:translate-y-0'
 
+const readMoreButton =
+  'inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-white px-3.5 font-semibold text-black transition-[background-color,transform] duration-150 hover:-translate-y-px hover:bg-[#ece9e4] hover:text-black motion-reduce:hover:translate-y-0'
+
 function ProjectRow({ project }: { project: Project }) {
   const { Icon, tile } = categoryStyles[project.icon]
+  const hasCaseStudy = Boolean(findCaseStudy(project.slug))
   return (
     <article className="flex flex-wrap items-center gap-x-4 gap-y-3.5 rounded-tile border border-white/[0.08] bg-white/[0.04] px-4 py-3.5 transition-colors duration-200 hover:bg-white/[0.06]">
       <div className="flex min-w-0 flex-[3_1_300px] items-center gap-3.5">
@@ -21,7 +27,15 @@ function ProjectRow({ project }: { project: Project }) {
           <Icon size={22} strokeWidth={1.75} aria-hidden="true" />
         </span>
         <div className="min-w-0">
-          <h3 className="m-0 text-base font-semibold leading-[1.35]">{project.title}</h3>
+          <h3 className="m-0 text-base font-semibold leading-[1.35]">
+            {hasCaseStudy ? (
+              <a href={caseStudyHref(project.slug)} className="underline-offset-4 hover:text-yellow hover:underline">
+                {project.title}
+              </a>
+            ) : (
+              project.title
+            )}
+          </h3>
           <p className="mb-0 mt-0.5 text-[13px] text-white/[0.68]">
             {project.role} · {project.categoryLabel}
           </p>
@@ -46,12 +60,17 @@ function ProjectRow({ project }: { project: Project }) {
         {project.date}
       </p>
 
-      <div className="flex flex-[0_0_140px] flex-wrap gap-2 text-[13px]">
-        {project.repo && (
-          <a href={project.repo} className={linkButton}>
-            GitHub
+      <div className="flex flex-[0_0_190px] flex-wrap items-center gap-2 text-[13px]">
+        {hasCaseStudy && (
+          <a href={caseStudyHref(project.slug)} className={readMoreButton}>
+            Read more
             <span className="sr-only">: {project.title}</span>
-            <ArrowUpRight size={14} strokeWidth={2} aria-hidden="true" />
+            <ArrowRight size={14} strokeWidth={2} aria-hidden="true" />
+          </a>
+        )}
+        {project.repo && (
+          <a href={project.repo} className={cn(linkButton, 'w-10 justify-center px-0')} aria-label={`${project.title} on GitHub`} title="GitHub">
+            <GitHubIcon size={18} className="h-[18px] w-[18px] flex-none" />
           </a>
         )}
         {project.demo && (
@@ -64,7 +83,7 @@ function ProjectRow({ project }: { project: Project }) {
         {!project.repo && !project.demo && (
           <span className="inline-flex items-center gap-1.5 text-white/[0.68]">
             <Lock size={14} strokeWidth={2} aria-hidden="true" />
-            Private team repo
+            Private repo
           </span>
         )}
       </div>
@@ -121,7 +140,7 @@ export function Projects() {
         <span className="flex-[3_1_300px]">Project</span>
         <span className="flex-[2_1_220px]">Key result</span>
         <span className="flex-[0_0_110px]">Date</span>
-        <span className="flex-[0_0_140px]">Links</span>
+        <span className="flex-[0_0_190px]">Links</span>
       </div>
 
       <p className="sr-only" aria-live="polite">

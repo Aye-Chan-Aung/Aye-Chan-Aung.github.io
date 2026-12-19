@@ -26,7 +26,7 @@ export function SideRail() {
       className="glass sticky top-5 hidden w-[72px] flex-none flex-col items-center gap-2 rounded-[28px] border-white/10 bg-rail py-4 md:flex"
     >
       <a
-        href="#top"
+        href="/#top"
         aria-label={`${profile.initials}: ${profile.name}, back to top`}
         className="mb-5 grid h-11 w-11 place-items-center rounded-full bg-white font-display text-xs font-bold tracking-[0.02em] text-black hover:text-black"
       >
@@ -37,7 +37,7 @@ export function SideRail() {
         return (
           <a
             key={id}
-            href={`#${id}`}
+            href={`/#${id}`}
             aria-label={label}
             title={label}
             aria-current={isActive ? 'location' : undefined}

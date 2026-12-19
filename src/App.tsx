@@ -1,14 +1,14 @@
 import { LazyMotion, domAnimation } from 'framer-motion'
-import { About } from './components/About'
-import { Contact } from './components/Contact'
-import { Education } from './components/Education'
-import { FeaturedResearch } from './components/FeaturedResearch'
 import { Footer } from './components/Footer'
-import { Hero } from './components/Hero'
-import { Projects } from './components/Projects'
 import { SideRail } from './components/SideRail'
-import { Skills } from './components/Skills'
 import { TopBar } from './components/TopBar'
+import { projectSlugFromPath } from './lib/route'
+import { CaseStudyPage } from './pages/CaseStudyPage'
+import { HomePage } from './pages/HomePage'
+
+// Static site: each /projects/<slug>/ path is its own HTML file (see vite.config.ts),
+// so a simple path check is all the routing we need.
+const slug = projectSlugFromPath(window.location.pathname)
 
 function App() {
   return (
@@ -23,15 +23,7 @@ function App() {
         <SideRail />
         <div className="mx-auto flex min-w-0 max-w-content flex-auto flex-col gap-5">
           <TopBar />
-          <main id="main" className="flex flex-col gap-5">
-            <Hero />
-            <About />
-            <FeaturedResearch />
-            <Projects />
-            <Skills />
-            <Education />
-            <Contact />
-          </main>
+          {slug ? <CaseStudyPage slug={slug} /> : <HomePage />}
           <Footer />
         </div>
       </div>

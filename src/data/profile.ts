@@ -43,7 +43,7 @@ export const heroStats = [
   { value: "98.89%", label: "Model accuracy", dot: "blue" },
   { value: "229K+", label: "Posts analysed", dot: "pink" },
   { value: "3.63", label: "GPA at KMUTT", dot: "green" },
-  { value: "8", label: "Projects shipped", dot: "orange" },
+  { value: "10", label: "Projects shipped", dot: "orange" },
 ] as const;
 
 export const featuredResult = {
@@ -88,7 +88,8 @@ export const research = {
   tags: ["PyTorch", "Hugging Face", "NLP", "Explainable AI", "LIME", "SHAP"],
   repo: "https://github.com/Aye-Chan-Aung/Detecting-Suicidal-Ideation-with-MentalRoBERTa-LIME-SHAP",
   paperUrl: undefined as string | undefined, // TODO: add the paper link
-  plotImage: undefined as string | undefined, // e.g. "/projects/lime-shap.webp"
+  plotImage: "/projects/mentalroberta-lime.png" as string | undefined,
+  caseStudy: "/projects/mentalroberta/",
 };
 
 export const projectFilters: { id: "all" | ProjectCategory; label: string }[] = [
@@ -126,7 +127,7 @@ export const projects: Project[] = [
     summary: "An SE-ResNet CNN trained on mel-spectrograms of breathing audio, evaluated patient by patient.",
     metric: "0.818 ROC-AUC",
     metricLabel: "76.3% accuracy, SE-ResNet on mel-spectrograms, patient-level evaluation",
-    tags: ["PyTorch", "CNN", "Audio", "Deep learning"],
+    tags: ["TensorFlow", "Keras", "CNN", "librosa"],
     repo: "https://github.com/Aye-Chan-Aung/Sleep-Apnea-Detection-From-Breathing-Sounds-Using-Deep-Learning",
   },
   {
@@ -169,8 +170,8 @@ export const projects: Project[] = [
     icon: "data",
     featured: false,
     summary: "How sleep, activity, gender and sleep disorders relate, with significance tested in SciPy.",
-    metric: "100+ participants",
-    metricLabel: "Sleep, activity, gender and disorders tested for significance with SciPy",
+    metric: "100 participants",
+    metricLabel: "−0.85 age vs sleep-quality correlation; gender gap significant (t = −14.3)",
     tags: ["Python", "Pandas", "SciPy", "Seaborn"],
     repo: "https://github.com/Aye-Chan-Aung/Sleep-And-Health-Analysis",
   },
@@ -185,9 +186,9 @@ export const projects: Project[] = [
     featured: false,
     summary: "Real-time camera waste classification with disposal guidance and custom bin preferences.",
     metric: "Real-time camera AI",
-    metricLabel: "Waste classification UI with disposal guidance; led WBS and Wideband Delphi",
-    tags: ["Mobile", "AI integration", "Project management"],
-    privateRepo: true,
+    metricLabel: "Roboflow detection + Gemini disposal tips; I built the home and profile screens",
+    tags: ["Flutter", "Riverpod", "FastAPI", "Gemini"],
+    repo: "https://github.com/Aye-Chan-Aung/trasholini",
   },
   {
     slug: "echo",
@@ -200,9 +201,9 @@ export const projects: Project[] = [
     featured: false,
     summary: "Flutter UI for recording, playback and organised journal entries.",
     metric: "iOS + Android",
-    metricLabel: "Flutter recording and playback UI, delivered on time as PM",
-    tags: ["Flutter", "Dart", "Project management"],
-    privateRepo: true,
+    metricLabel: "Record, transcribe and replay voice entries; delivered on time as PM",
+    tags: ["Flutter", "Firebase", "Speech-to-text"],
+    repo: "https://github.com/Aye-Chan-Aung/echo",
   },
   {
     slug: "property-seeker",
@@ -216,15 +217,30 @@ export const projects: Project[] = [
     summary: "A responsive real estate site with property cards and dynamic search filters.",
     metric: "Front end + back end",
     metricLabel: "Property cards, dynamic search filters and the backend services",
-    tags: ["JavaScript", "CSS", "Node.js"],
-    privateRepo: true,
+    tags: ["React", "Material UI", "Express", "MySQL"],
+    repo: "https://github.com/Aye-Chan-Aung/property-seeker",
+  },
+  {
+    slug: "campuslink-chatbot",
+    title: "CampusLink Chatbot — KMUTT Campus Assistant",
+    role: "Backend Developer",
+    date: "12/2024",
+    categories: ["ai-ml", "web-mobile"],
+    categoryLabel: "Chatbot · Backend",
+    icon: "web",
+    featured: false,
+    summary: "Dialogflow CX assistant inside KMUTT's CampusLink super-app; I wrote the webhook layer that answers students from the database.",
+    metric: "18 intent handlers",
+    metricLabel: "Exam scores, courses, library, clubs, fees and lost & found, answered from PostgreSQL",
+    tags: ["Dialogflow CX", "Express", "Prisma", "PostgreSQL"],
+    repo: "https://github.com/Aye-Chan-Aung/campus-server/tree/main/modules/chatbot",
   }
 ];
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: "AI / ML", items: ["PyTorch", "Hugging Face Transformers", "Scikit-Learn", "XGBoost", "LightGBM", "NLP", "Explainable AI (LIME, SHAP)", "LLM Integration"] },
-  { group: "Data", items: ["Python", "Pandas", "NumPy", "SciPy", "SQL", "Power BI", "Matplotlib", "Seaborn"] },
-  { group: "Web & Mobile", items: ["React", "Node.js", "HTML", "CSS", "JavaScript", "Flutter"] },
+  { group: "AI / ML", items: ["PyTorch", "TensorFlow / Keras", "Hugging Face Transformers", "Scikit-Learn", "XGBoost", "LightGBM", "NLP", "Explainable AI (LIME, SHAP)", "LLM Integration"] },
+  { group: "Data", items: ["Python", "Pandas", "NumPy", "SciPy", "SQL", "PostgreSQL", "Power BI", "Matplotlib", "Seaborn"] },
+  { group: "Web & Mobile", items: ["React", "Node.js", "Express", "FastAPI", "Flutter", "Firebase", "HTML", "CSS"] },
   { group: "Programming languages", items: ["Python", "Java", "JavaScript", "SQL", "Dart"] },
   { group: "Tools", items: ["Git", "GitHub", "Jupyter"] },
   { group: "Soft skills", items: ["Leadership", "Project management (WBS, Wideband Delphi)", "Communication", "Teamwork", "Problem-solving", "Adaptability"] },
