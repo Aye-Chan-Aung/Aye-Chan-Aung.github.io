@@ -37,7 +37,7 @@ export function Contact() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-40 -left-[120px] h-[480px] w-[480px] rounded-full bg-[radial-gradient(circle,rgba(232,128,70,0.35)_0%,rgba(232,128,70,0)_65%)]"
+        className="pointer-events-none absolute -bottom-40 -left-[120px] h-[480px] w-[480px] rounded-full glow"
       />
       <div className="relative min-w-0 flex-[1_1_380px]">
         <h2 id="contact-heading" className="mb-3.5 mt-0 font-display text-[2.25rem] font-semibold leading-[1.08] tracking-[-0.03em] md:text-display">

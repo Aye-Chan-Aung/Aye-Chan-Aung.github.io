@@ -7,7 +7,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        bg: '#171514',
+        bg: '#0f1117',
         glass: 'rgba(255,255,255,0.07)',
         'glass-strong': 'rgba(255,255,255,0.10)',
         'glass-inner': 'rgba(255,255,255,0.05)',

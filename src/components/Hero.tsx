@@ -17,7 +17,7 @@ export function Hero() {
       <div className="glass relative min-w-0 flex-[2_1_600px] overflow-hidden">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-20 -top-10 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(232,128,70,0.45)_0%,rgba(232,128,70,0)_65%)]"
+          className="pointer-events-none absolute -right-20 -top-10 h-[520px] w-[520px] rounded-full glow"
         />
         <div className="relative p-6 pt-7 md:p-10">
           <p className="mb-[18px] mt-0 inline-flex items-center gap-2 rounded-full border border-white/[0.14] bg-glass-strong px-3 py-1.5 text-[13px] font-medium">

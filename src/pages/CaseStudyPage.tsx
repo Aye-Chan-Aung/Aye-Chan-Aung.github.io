@@ -43,7 +43,7 @@ export function CaseStudyPage({ slug }: { slug: string }) {
       <header id="top" className="glass relative overflow-hidden p-6 md:p-10">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-24 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(232,128,70,0.40)_0%,rgba(232,128,70,0)_65%)]"
+          className="pointer-events-none absolute -right-24 -top-24 h-[520px] w-[520px] rounded-full glow"
         />
         <div className="relative">
           <a
