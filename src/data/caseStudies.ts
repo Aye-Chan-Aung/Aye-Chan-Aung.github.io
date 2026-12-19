@@ -540,7 +540,7 @@ export const caseStudies: CaseStudy[] = [
     eyebrow: 'Team project · KMUTT · 05/2025',
     lead: 'Point your phone at a piece of rubbish and Trasholini tells you what it is, which bin it belongs in and how to dispose of it safely.',
     description:
-      'Flutter + FastAPI app: real-time waste detection with a Roboflow model and disposal tips from Gemini. I built the home and profile screens and managed the project.',
+      'Android app (Flutter + FastAPI): real-time waste detection with a Roboflow model and disposal tips from Gemini. I built the home and profile screens and managed the project.',
     facts: [
       { label: 'Role', value: 'Frontend developer & project manager' },
       { label: 'Team', value: '4 students' },
@@ -550,7 +550,7 @@ export const caseStudies: CaseStudy[] = [
     metrics: [
       { value: 'Real-time', label: 'Camera detection over WebSocket' },
       { value: '2-stage', label: 'AI: detect, then explain' },
-      { value: 'iOS + Android', label: 'One Flutter codebase' },
+      { value: 'Android', label: 'Flutter mobile app' },
     ],
     stack: ['Flutter', 'Riverpod', 'go_router', 'FastAPI', 'WebSockets', 'Roboflow', 'Gemini 2.5 Flash', 'Firestore', 'Cloud Storage'],
     sections: [
